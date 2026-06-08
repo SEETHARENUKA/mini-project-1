@@ -1,0 +1,131 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:linear-gradient(
+135deg,
+#ff512f,
+#dd2476
+);
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+font-size:20px;
+margin-top:10px;
+}
+
+header{
+text-align:center;
+padding:20px;
+}
+
+.search-box{
+text-align:center;
+margin:20px;
+}
+
+input{
+padding:15px;
+width:350px;
+border:none;
+border-radius:30px;
+font-size:16px;
+}
+
+button{
+padding:15px 20px;
+border:none;
+border-radius:30px;
+background:#ff4d4d;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+
+
+.movie-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.movie-card{
+background:white;
+color:black;
+width:280px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+.movie-card:hover{
+transform:translateY(-12px);
+}
+
+.movie-card img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.movie-card h2{
+padding:10px;
+}
+
+.movie-card p{
+padding:5px 10px;
+}
+
+@media(max-width:768px){
+
+.movie-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+.fav-btn{
+width:90%;
+margin:10px;
+background:#ff4d6d;
+}
+.signup-container{
+    width:350px;
+    margin:100px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.signup-container h1{
+    color:black;
+    margin-bottom:20px;
+}
+
+.signup-container input{
+    width:90%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid gray;
+    border-radius:8px;
+}
+
+.signup-container button{
+    width:100%;
+    margin-top:15px;
+}

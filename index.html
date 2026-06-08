@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Search Engine</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>🎬 Movie Search Engine</h1>
+    <h3 id="welcome"></h3>
+    <button onclick="logout()">
+</button>
+    <button onclick="logout()">
+Logout
+</button>
+</header>
+<section class="hero">
+    <h1>🎬 Movie Search Engine</h1>
+    <p>Discover Your Favorite Movies</p>
+</section>
+<div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search Movie">
+
+    <button onclick="searchMovie()">
+        Search
+    </button>
+
+    <button onclick="clearSearch()">
+        Clear
+    </button>
+
+</div>
+
+<div id="movieContainer" class="movie-container">
+
+    <div class="movie-card">
+    <img src="images/rrr.jpg">
+
+        <h2>RRR</h2>
+
+        <p>Year: 2022</p>
+
+        <p>Genre: Action</p>
+
+        <p>Rating: 8.0 ⭐</p>
+
+        <p>
+            Two revolutionaries fight
+            against British rule.
+        </p>
+        <button class="fav-btn">
+❤️ Favorite
+</button>
+    </div>
+
+    <div class="movie-card">
+<img src="images/pushpa.jpg">
+        <h2>Pushpa</h2>
+
+        <p>Year: 2021</p>
+
+        <p>Genre: Action</p>
+
+        <p>Rating: 7.6 ⭐</p>
+
+        <p>
+            Rise of a sandalwood smuggler.
+        </p>
+        <button class="fav-btn">
+❤️ Favorite
+</button>
+    </div>
+
+    <div class="movie-card">
+<img src="images/baahubali.jpg">
+
+
+        <h2>Baahubali</h2>
+
+        <p>Year: 2015</p>
+
+        <p>Genre: Fantasy</p>
+
+        <p>Rating: 8.1 ⭐</p>
+
+        <p>
+            Epic kingdom adventure.
+        </p>
+        <button class="fav-btn">
+❤️ Favorite
+</button>
+    </div>
+
+    <div class="movie-card">
+<img src="images/kgf.jpg">
+
+        <h2>KGF</h2>
+
+        <p>Year: 2018</p>
+
+        <p>Genre: Action</p>
+
+        <p>Rating: 8.2 ⭐</p>
+
+        <p>
+            Rocky's rise in the gold fields.
+        </p>
+        <button class="fav-btn">
+❤️ Favorite
+</button>
+    </div>
+
+</div>
+<footer>
+<p>
+Movie Search Engine |
+</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
